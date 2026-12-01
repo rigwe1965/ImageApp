@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>Image Optimizer</title>
 <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
@@ -26,6 +27,7 @@
       <div class="upload-zone-content">
         <svg viewBox="0 0 24 24" class="upload-icon" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 16V4M12 4l-4 4M12 4l4 4"/><path d="M4 16v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></svg>
         <p>Drag &amp; drop an image here, or <button type="button" id="browse-btn-single" class="link-btn">browse files</button></p>
+        <p class="hint">Compress it, convert it, resize or crop it, then download the result.</p>
         <p class="hint">JPEG, PNG, WebP, BMP, GIF &mdash; up to 25MB</p>
       </div>
       <div class="upload-progress" id="upload-progress-single" hidden><div class="bar"></div></div>
