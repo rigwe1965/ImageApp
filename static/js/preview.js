@@ -75,6 +75,8 @@ const Preview = (() => {
     els.statOptimizedSize.textContent = humanSize(out.output_size_bytes);
     const savedPct = out.reduction_percent;
     els.statSaved.textContent = savedPct >= 0 ? savedPct.toFixed(1) + "%" : Math.abs(savedPct).toFixed(1) + "% larger";
+    // A larger file is not a saving: show it in the warning colour, not the success green.
+    els.statSaved.parentElement.classList.toggle("worse", savedPct < 0);
     els.statDimensions.textContent = `${out.width} × ${out.height}`;
 
     renderInfoList(els.infoOptimized, {
