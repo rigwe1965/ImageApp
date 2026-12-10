@@ -5,6 +5,7 @@ All notable changes to ImageApp. Follows [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Tab icon (`static/favicon.ico`, a white picture frame on the Image Optimizer plum, linked from the page): every first visit asked for `/favicon.ico` and got a 404 (#15).
 - LICENSE, SECURITY.md, this changelog, a pull request template and Dependabot config (project standard).
 - `.env.example` listing all 17 settings with their defaults (all commented out, so copying it changes nothing), and the 7 that were missing from the README table; `tests/test_env_example.py` fails when the code reads a setting that is not documented in both, or documents one it no longer reads.
 
